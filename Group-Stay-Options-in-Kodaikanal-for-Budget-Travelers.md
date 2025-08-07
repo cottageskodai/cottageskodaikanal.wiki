@@ -134,7 +134,6 @@ Centrally located or near transport hubs
 Estimated Price Range: ₹300 to ₹600 per person, per night
 
 Tips for Budget Group Travel in Kodaikanal:
-Book in Advance: Group stays are in high demand during peak season (April–June, December), so book early for better rates.
 
 Look for Group Discounts: Many places offer 10–20% discounts for groups above 6 or 10.
 
@@ -145,4 +144,4 @@ Cook Your Own Meals: Choosing a rental with a kitchen can save a lot on food exp
 Use Local Transport or Rent a Van: Instead of hiring multiple taxis, rent a tempo traveler or van for group sightseeing.
 
 Conclusion
-Kodaikanal’s charm lies not just in its scenic beauty but in its ability to accommodate all kinds of travelers—especially groups on a budget. From hostels and homestays to Airbnb villas and tented camps, there are a variety of group stay options available. By choosing the right type of accommodation and planning wisely, you can enjoy a comfortable, memorable, and affordable group trip to this beautiful hill station.
+From hostels and homestays to Airbnb villas and tented camps, there are a variety of group stay options available. By choosing the right type of accommodation and planning wisely, you can enjoy a comfortable, memorable, and affordable group trip to this beautiful hill station.
